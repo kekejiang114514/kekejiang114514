@@ -14,15 +14,6 @@ Birthday: 2012/2/4. I am a full-stack developer.
 平时主要写研究技术，也做 Minecraft 服务端插件开发，Copfire Network服务器腐竹（服务器已逝）  
 I usually write and research technology, and I also develop Minecraft server plugins. I was the server owner of Copfire Network(now defunct).
 
-我是一名介于 MTF 和 MTX 之间的跨性别者，正在努力成为更好的自己，也在继续学习和探索更多技术。  
-I am a transgender person somewhere between MTF and MTX, working hard to become a better version of myself while continuing to learn and explore more technologies.
-
-我的存在，就是对恶意最大的反抗！  
-My existence is the greatest resistance to malice!
-
-我不为取悦偏见而活，只为真实地成为自己。多元性别者值得被看见、被尊重、被平等对待！  
-I don't live to please prejudice — I live to truly be myself. Gender-diverse people deserve to be seen, respected, and treated equally!
-
 ---
 
 ### 技能树 / Skill Tree
